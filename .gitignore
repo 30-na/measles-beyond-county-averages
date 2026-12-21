@@ -3,4 +3,5 @@
 .RData
 .Ruserdata
 raw_data/
-processed_data/
+processed_data/*
+!processed_data/school_year_data.csv

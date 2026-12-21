@@ -152,5 +152,5 @@ for (m in if (nzchar(fig_suffix)) 'sd' else names(short_names)) {
     plot_grid(panel_d, panel_e, nrow = 1, rel_widths = c(1.15, 1), labels = c('D', 'E'), label_size = 18, label_colour = ink),
     ncol = 1, labels = c('A', '', ''), label_size = 18, label_colour = ink, rel_heights = c(.85, 1.05, 1.05))
   ggsave(file.path('figures', paste0(m, '_summary_figure', fig_suffix, '.png')), figure,
-    width = 11, height = 13.1, dpi = 150, bg = 'white')
+    width = 11, height = 13.1, dpi = 300, bg = 'white')
 }
