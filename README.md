@@ -67,7 +67,6 @@ The analytical dataset (58,210 school-year records) is included in this reposito
 | Column | Description |
 |---|---|
 | `year` | School year, e.g. `2014-15` |
-| `year_start` | First calendar year of the school year, e.g. `2014` |
 | `period` | `Pre` (2014-15 to 2019-20), `Pandemic` (2020-21 to 2022-23) or `Post` (2023-24 to 2025-26) |
 | `id` | 15-digit ISBE school identifier (RCDTS code); a leading 0 was added to 14-digit IDs |
 | `district` | School district name, as reported |
@@ -78,7 +77,7 @@ The analytical dataset (58,210 school-year records) is included in this reposito
 | `coverage` | Measles coverage (%): the reported % in all years except 2014-15 and 2020-21, where it is 100 x protected / enrollment |
 | `valid_coverage` | `TRUE` if coverage is between 0 and 100 |
 | `valid_enrollment` | `TRUE` if enrollment is greater than 0 |
-| `exclusion` | `Included`, `County unavailable` (241 records) or `Coverage unavailable/outside 0-100` (89 records) |
+| `exclusion` | `Included`, `County unavailable` or `Coverage unavailable/outside 0-100` |
 
 Records whose `id` appeared more than once in the same school year were removed. County analyses use the 57,880 `Included` records; enrollment-weighted measures also require `valid_enrollment` (290 included records lack it).
 
